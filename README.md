@@ -1,7 +1,20 @@
-# Joshua Normandin — Backend and Systems Engineer
+# Joshua Normandin
 
-Self-taught software developer in Ottawa, Canada. I build Java and Python systems with strong testing and operational discipline — and the tooling that proves they work. I am seeking backend, platform, or developer-tooling roles in Ottawa or remotely.
+**Backend & Systems Engineer** · Ottawa, ON · Java 21 · Spring Boot · PostgreSQL · Kafka · Python
 
+I build backend services, data pipelines, and deterministic testing harnesses that fail loudly and prove they work against real dependencies—not mocks.
+
+Before moving into software, I spent years in multi-trade construction, welding, and mechanical repair. I brought the same rule from the job site into engineering: **if it isn't load-tested and verifiable, it isn't finished.**
+
+---
+
+### What Hiring Managers Should Look At First
+
+If you only have two minutes, start with **[`feedline`](https://github.com/kopekijay11-hub/feedline)**—it is full, runnable source code built to production standards:
+
+- **Real integration tests (`mvn clean verify`):** Spins up live **PostgreSQL** and **Apache Kafka** via Testcontainers, enforced alongside **SpotBugs** static analysis.
+- **Transactional Outbox Pattern:** Atomically writes ingested entries and `outbox_events` in PostgreSQL (Flyway V1–V13) before relaying to Kafka (`feedline.items.ingested`) for at-least-once delivery.
+- **Polite, resilient ingestion:** Polls 40 feeds with per-host rate limiting, condition
 ## Projects
 
 | Project | What it is | Evidence | Status |
