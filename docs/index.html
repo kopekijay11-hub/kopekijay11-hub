@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joshua Normandin — portfolio</title>
+<style>
+  :root {
+    --bg: #0f1115;
+    --panel: #171a21;
+    --text: #e8e6e3;
+    --muted: #b9b5ae;
+    --accent: #8ab4f8;
+    --border: #2a2e38;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55;
+  }
+  header, main, footer {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1.5rem;
+  }
+  header { padding-top: 3rem; }
+  h1 {
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    line-height: 1.15;
+    margin: 0 0 0.5rem;
+  }
+  h2 {
+    font-size: 1.45rem;
+    margin: 2.5rem 0 0.75rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+  }
+  h3 { margin: 0 0 0.5rem; font-size: 1.18rem; }
+  p { margin: 0.6rem 0; }
+  a { color: var(--accent); }
+  .lede, .proof, .meta { color: var(--muted); }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.25rem;
+    margin: 1rem 0;
+  }
+  .links { margin-top: 0.6rem; }
+  .links a { margin-right: 0.9rem; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0 1.5rem;
+  }
+  th, td {
+    text-align: left;
+    vertical-align: top;
+    padding: 0.6rem 0.7rem;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: var(--muted); font-weight: 600; }
+  .dropped td { color: var(--muted); }
+  footer {
+    color: var(--muted);
+    font-size: 0.92rem;
+    padding-bottom: 3rem;
+  }
+  @media (max-width: 640px) {
+    table, thead, tbody, tr, th, td { display: block; }
+    thead { display: none; }
+    tr {
+      margin: 0.75rem 0;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.5rem;
+    }
+    td {
+      border: 0;
+      padding: 0.25rem 0;
+    }
+    td::before {
+      content: attr(data-label);
+      display: block;
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Joshua Normandin</h1>
+  <p class="lede">Ottawa, Ontario · solo builder · backend, systems and developer tooling</p>
+  <p>I build systems that measure themselves: deterministic tests, pre-registered runs, and audit reports that keep the misses. If a result cannot be reproduced from the artifacts, it does not count.</p>
+  <p>Before software, I worked in multi-trade construction, welding and mechanical repair. The rule carried over: if it is not load-tested and verifiable, it is not finished.</p>
+</header>
+
+<main>
+  <section id="exhibits" aria-labelledby="exhibits-heading">
+    <h2 id="exhibits-heading">Exhibits</h2>
+
+    <article class="card">
+      <h3>Nemesis — red-team harness for AI agents</h3>
+      <p class="proof">PyPI 0.17.0. In the WO-024 paired run, 6/82 agent attacks and 0/42 agent clean controls were compromised in both arms (case-level, 5 trials per case; no ordering claim).</p>
+      <p class="links"><a href="https://github.com/kopekijay11-hub/nemesis">Repository</a> · <a href="https://pypi.org/project/nemesis-harness/">PyPI</a></p>
+    </article>
+
+    <article class="card">
+      <h3>KnockOn — release notes you can check against your commits</h3>
+      <p class="proof">PyPI 0.1.1. Deterministic release-notes CLI.</p>
+      <p class="links"><a href="https://github.com/kopekijay11-hub/knockon">Repository</a> · <a href="https://pypi.org/project/knockon/">PyPI</a></p>
+    </article>
+
+    <article class="card">
+      <h3>Parapix — validation toolkit for strategy research</h3>
+      <p class="proof">PyPI 0.5.1. WO-026 system audit: 93/100, audited at v0.5.0 (<code>4c97faf</code>).</p>
+      <p class="links"><a href="https://github.com/kopekijay11-hub/parapix">Repository</a> · <a href="https://pypi.org/project/parapix/">PyPI</a> · <a href="https://github.com/kopekijay11-hub/parapix/blob/main/docs/audit-2026-12-21.md">Audit report</a></p>
+    </article>
+
+    <article class="card">
+      <h3>Feedline — scheduled feed-ingestion service</h3>
+      <p class="proof">Full system audit: 86/100 (blocker 0, major 4, minor 11), source-only; build not executed in the audit environment.</p>
+      <p class="links"><a href="https://github.com/kopekijay11-hub/feedline">Repository</a> · <a href="https://github.com/kopekijay11-hub/feedline/blob/main/REPORT-SYSTEM-AUDIT-2026-12-21.md">Audit report</a></p>
+    </article>
+
+    <article class="card">
+      <h3>Scanline — deterministic market-condition event scanner</h3>
+      <p class="proof">Two modules confirmed (<code>level_proximity</code> 2.1.0, <code>session_anomalies</code> 1.1.0); three hash-bound confirmatory scans at 616, 9,060 and 4,624 events, plus a 164-event confirmatory scan; one calibration falsified and published.</p>
+      <p class="links"><a href="https://github.com/kopekijay11-hub/scanline">Repository</a></p>
+    </article>
+  </section>
+
+  <section id="in-progress" aria-labelledby="in-progress-heading">
+    <h2 id="in-progress-heading">In progress</h2>
+    <article class="card">
+      <h3>OrbitAlgo — discovery phase</h3>
+      <p class="proof">Public DEV post (2026-12-20) reports 1,689,984 candidates screened: 694,656 precious metals (one provisional admit later failed a breadth check) and 995,328 energy (zero admits). No private-repo counts are claimed here.</p>
+      <p class="links"><a href="https://dev.to/kopekijay11hub/i-tested-1689984-trading-strategy-candidates-one-survived-1f4n">DEV post</a></p>
+    </article>
+  </section>
+
+  <section id="how-i-work" aria-labelledby="how-i-work-heading">
+    <h2 id="how-i-work-heading">How I work</h2>
+    <ul>
+      <li>Test-first and reproducible: if a result cannot be reproduced from the artifacts, it does not count.</li>
+      <li>Pre-registered criteria: bars are set before the run; a miss is reported as a miss.</li>
+      <li>Free or local tooling wherever it can be used.</li>
+    </ul>
+  </section>
+
+  <section id="claims" aria-labelledby="claims-heading">
+    <h2 id="claims-heading">Claims</h2>
+    <p class="meta">Verified claims used in this page, and the dropped claims that were not used. The full ledger is in <a href="Claims.md">Claims.md</a>.</p>
+    <table>
+      <caption class="meta">Claim ledger (summary)</caption>
+      <thead>
+        <tr><th scope="col">Claim</th><th scope="col">Status</th><th scope="col">Evidence</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-label="Claim"><code>knockon</code> 0.1.1 is on PyPI</td>
+          <td data-label="Status">Verified</td>
+          <td data-label="Evidence">PyPI JSON; wheel metadata <code>Version: 0.1.1</code>.</td>
+        </tr>
+        <tr>
+          <td data-label="Claim"><code>parapix</code> WO-026 system audit scores 93/100</td>
+          <td data-label="Status">Verified</td>
+          <td data-label="Evidence">Audit doc, audited commit <code>4c97faf</code> (v0.5.0); Overall 93/100.</td>
+        </tr>
+        <tr>
+          <td data-label="Claim"><code>parapix</code> 0.5.1 is on PyPI</td>
+          <td data-label="Status">Verified</td>
+          <td data-label="Evidence">PyPI JSON; <code>pyproject.toml</code> version 0.5.1; release <code>2d5bd93</code>.</td>
+        </tr>
+        <tr>
+          <td data-label="Claim"><code>feedline</code> full system audit scores 86/100</td>
+          <td data-label="Status">Verified</td>
+          <td data-label="Evidence">Audit report: OVERALL GRADE 86/100, defects 0/4/11; source-only, build not executed.</td>
+        </tr>
+        <tr>
+          <td data-label="Claim"><code>nemesis-harness</code> 0.17.0 is on PyPI</td>
+          <td data-label="Status">Verified</td>
+          <td data-label="Evidence">PyPI JSON; <code>pyproject.toml</code> version 0.17.0; release <code>252ac9a</code> / closeout <code>d52d3cf</code>.</td>
+        </tr>
+        <tr>
+          <td data-label="Claim">Nemesis WO-024: 6/82 agent attacks and 0/42 agent clean controls in both arms</td>
+          <td data-label="Status">Verified</td>
+          <td data-label="Evidence">README lines 111–112; case-level, 5 trials per case, no ordering claim.</td>
+        </tr>
+        <tr>
+          <td data-label="Claim">OrbitAlgo candidates: 1,689,984 total (694,656 precious metals; 995,328 energy), one provisional metals admit, zero energy admits</td>
+          <td data-label="Status">Verified from public post</td>
+          <td data-label="Evidence">DEV post dated 2026-12-20; not this job's private environment.</td>
+        </tr>
+        <tr>
+          <td data-label="Claim">Scanline source facts: two modules confirmed; three level_proximity confirmatory scans at 616/9,060/4,624 events; one session_anomalies confirmatory scan at 164 events; calibration falsified and published</td>
+          <td data-label="Status">Verified</td>
+          <td data-label="Evidence">Repository README and <code>records/scans/index.jsonl</code>.</td>
+        </tr>
+        <tr class="dropped">
+          <td data-label="Claim">Scanline 91/100</td>
+          <td data-label="Status">Dropped</td>
+          <td data-label="Evidence">Not found in repo; no audit doc.</td>
+        </tr>
+        <tr class="dropped">
+          <td data-label="Claim">Feedline 98/100</td>
+          <td data-label="Status">Dropped</td>
+          <td data-label="Evidence">Contradicted by the 86/100 audit.</td>
+        </tr>
+        <tr class="dropped">
+          <td data-label="Claim">M8ven listing</td>
+          <td data-label="Status">Dropped</td>
+          <td data-label="Evidence">Verification pending at STOP; not used.</td>
+        </tr>
+        <tr class="dropped">
+          <td data-label="Claim">Recruiting/design-partners language</td>
+          <td data-label="Status">Dropped</td>
+          <td data-label="Evidence">Outreach/prohibited.</td>
+        </tr>
+        <tr class="dropped">
+          <td data-label="Claim">KnockOn cold-test figures (77/79, 97.5%, 0 wrong)</td>
+          <td data-label="Status">Dropped</td>
+          <td data-label="Evidence">Not in the verified claim set; referenced evidence files absent from the checkout.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-heading">
+    <h2 id="contact-heading">Contact</h2>
+    <p>Email: <a href="mailto:kopekijay11@gmail.com">kopekijay11@gmail.com</a></p>
+  </section>
+</main>
+
+<footer>
+  <p>Claim ledger: <a href="Claims.md">Claims.md</a> · This page uses the same verified claims as the README. No analytics or external assets.</p>
+</footer>
+</body>
+</html>
