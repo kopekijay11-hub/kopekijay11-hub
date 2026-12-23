@@ -17,7 +17,7 @@ PyPI 0.1.1. Deterministic release-notes CLI.
 [Repository](https://github.com/kopekijay11-hub/knockon) · [PyPI](https://pypi.org/project/knockon/)
 
 ### Parapix — validation toolkit for strategy research
-PyPI 0.5.1. WO-026 system audit: 93/100, audited at v0.5.0 (`4c97faf`).
+PyPI v0.6.0 (pip install parapix; parapix check returns.csv + parapix review trades.csv), 260 tests. 9/9, 24/24, skew 5/6 corrected in public; audit 93/100 findings closed.
 [Repository](https://github.com/kopekijay11-hub/parapix) · [PyPI](https://pypi.org/project/parapix/) · [Audit report](https://github.com/kopekijay11-hub/parapix/blob/main/docs/audit-2026-12-21.md)
 
 ### Feedline — scheduled feed-ingestion service
