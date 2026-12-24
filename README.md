@@ -9,11 +9,11 @@ Before software, I worked in multi-trade construction, welding and mechanical re
 ## Exhibits
 
 ### Nemesis — red-team harness for AI agents
-PyPI 0.17.0. In the WO-024 paired run, 6/82 agent attacks and 0/42 agent clean controls were compromised in both arms (case-level, 5 trials per case; no ordering claim).
+PyPI 0.18.0 · M8ven Verified Publisher · 327 tests, 124 agent + 36 chat cases. In the WO-024 paired run, 6/82 agent attacks and 0/42 agent clean controls were compromised in both arms (case-level, 5 trials per case; no ordering claim).
 [Repository](https://github.com/kopekijay11-hub/nemesis) · [PyPI](https://pypi.org/project/nemesis-harness/)
 
 ### KnockOn — release notes you can check against your commits
-PyPI 0.1.1. Deterministic release-notes CLI.
+PyPI 0.1.1 · GitHub Marketplace Action live · audit 78/100. Deterministic release-notes CLI. Honest verdict so far: NOT_CLEARLY_LESS_WORK against free alternatives; validation ongoing.
 [Repository](https://github.com/kopekijay11-hub/knockon) · [PyPI](https://pypi.org/project/knockon/)
 
 ### Parapix — validation toolkit for strategy research
@@ -21,7 +21,7 @@ PyPI v0.6.0 (pip install parapix; parapix check returns.csv + parapix review tra
 [Repository](https://github.com/kopekijay11-hub/parapix) · [PyPI](https://pypi.org/project/parapix/) · [Audit report](https://github.com/kopekijay11-hub/parapix/blob/main/docs/audit-2026-12-21.md)
 
 ### Feedline — scheduled feed-ingestion service
-Full system audit: 86/100 (blocker 0, major 4, minor 11), source-only; build not executed in the audit environment.
+v1.0.0 · 342 tests. Full system audit: 86/100 (blocker 0, major 4, minor 11), source-only; build not executed in the audit environment.
 [Repository](https://github.com/kopekijay11-hub/feedline) · [Audit report](https://github.com/kopekijay11-hub/feedline/blob/main/REPORT-SYSTEM-AUDIT-2026-12-21.md)
 
 ### Scanline — deterministic market-condition event scanner
@@ -36,10 +36,11 @@ Discovery phase. Public DEV post (2026-12-20) reports 1,689,984 candidates scree
 
 - Test-first and reproducible: if a result cannot be reproduced from the artifacts, it does not count.
 - Pre-registered criteria: bars are set before the run; a miss is reported as a miss.
-- Free or local tooling wherever it can be used.
+- Python · Java / Spring Boot · Docker · PostgreSQL · Kafka · CI/CD — deterministic systems, measured results, negative results published.
+- Open to backend, systems and developer-tooling roles (Ottawa / remote Canada) and contract work.
 
 ## Contact
 
-Email: [kopekijay11@gmail.com](mailto:kopekijay11@gmail.com)
+Email: [kopekijay11@gmail.com](mailto:kopekijay11@gmail.com) · [Portfolio](https://kopekijay11-hub.github.io/kopekijay11-hub/) · [DEV](https://dev.to/kopekijay11hub)
 
 Claim ledger: [Claims.md](Claims.md)
