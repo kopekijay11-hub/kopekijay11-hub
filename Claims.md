@@ -10,9 +10,9 @@ Scope: every claim used in `README.md` and `docs/index.html` in this repository.
 |---|---|---|---|
 | `knockon` 0.1.1 is on PyPI | Verified | PyPI JSON for `knockon` reports latest 0.1.1 (releases 0.1.0, 0.1.1); `docs/knockon-0.1.1-py3-none-any.whl` metadata says `Version: 0.1.1`. https://pypi.org/pypi/knockon/json | README KnockOn; index |
 | `parapix` WO-026 system audit scores 93/100 | Verified | `parapix/docs/audit-2026-12-21.md:6` (audited commit `4c97faf`, v0.5.0), `:323` (Overall 93/100), `:359` (machine-readable). Present on origin/main via `3105c74` and release `2d5bd93`. https://github.com/kopekijay11-hub/parapix/blob/main/docs/audit-2026-12-21.md | README Parapix; index |
-| `parapix` 0.5.1 is on PyPI | Verified | PyPI JSON for `parapix` reports latest 0.5.1; `parapix/pyproject.toml:7` version `0.5.1`; release `2d5bd93` on origin/main. https://pypi.org/pypi/parapix/json | README Parapix; index |
+| `parapix` 0.6.0 is on PyPI | Verified | PyPI JSON for `parapix` reports latest 0.6.0 (verified 2026-12-23); release `2d895fe` on origin/main. https://pypi.org/pypi/parapix/json | README Parapix; index |
 | `feedline` full system audit scores 86/100 | Verified | `feedline/REPORT-SYSTEM-AUDIT-2026-12-21.md:13` (OVERALL GRADE 86/100), `:14` (defects 0/4/11), `:57` (Overall 86/100); audit base `556a158`; merge `22d5ce3` and fixes `4cdd8b5` on origin/main. Source-only: build not executed (mvn/Docker unavailable). https://github.com/kopekijay11-hub/feedline/blob/main/REPORT-SYSTEM-AUDIT-2026-12-21.md | README Feedline; index |
-| `nemesis-harness` 0.17.0 is on PyPI | Verified | PyPI JSON for `nemesis-harness` reports latest 0.17.0; `nemesis/pyproject.toml:7` version `0.17.0`; release `252ac9a` / closeout `d52d3cf` on origin/main. https://pypi.org/pypi/nemesis-harness/json | README Nemesis; index |
+| `nemesis-harness` 0.18.0 is on PyPI | Verified | PyPI JSON for `nemesis-harness` reports latest 0.18.0 (verified 2026-12-23) on origin/main. https://pypi.org/pypi/nemesis-harness/json | README Nemesis; index |
 | Nemesis WO-024 paired run: 6/82 agent attacks and 0/42 agent clean controls in both arms | Verified | `nemesis/README.md:111-112` (both rows); source `reports/job-reports/wo-024-paired-run.md`; case-level, 5 trials per case, no ordering claim. https://github.com/kopekijay11-hub/nemesis/blob/main/README.md#L111-L112 | README Nemesis; index |
 | OrbitAlgo candidate counts from public DEV post (2026-12-20) | Verified from public post | 1,689,984 total: 694,656 precious metals (one provisional admit later failed a breadth check) + 995,328 energy (zero admits). Used only in the labelled in-progress OrbitAlgo note; no private-repo counts. https://dev.to/kopekijay11hub/i-tested-1689984-trading-strategy-candidates-one-survived-1f4n | README In progress; index |
 | Scanline source facts | Verified from repo | Two modules confirmed (`level_proximity` 2.1.0, `session_anomalies` 1.1.0); three confirmatory `level_proximity` scans at 616, 9,060 and 4,624 events and one `session_anomalies` confirmatory scan at 164 events (`records/scans/index.jsonl`); calibration 1.0.0 falsified and published (`README.md:10`; ledger). https://github.com/kopekijay11-hub/scanline/blob/main/README.md | README Scanline; index |
@@ -23,7 +23,7 @@ Scope: every claim used in `README.md` and `docs/index.html` in this repository.
 |---|---|---|
 | Scanline 91/100 | Dropped | Not found in the repo; no audit doc. Describe only what source proves. |
 | Feedline 98/100 | Dropped | Contradicted by the current 86/100 audit. |
-| M8ven listing | Dropped | Verification pending at STOP; not used. |
+| M8ven Verified Publisher (Nemesis) | Verified | Verified Publisher confirmed 2026-12-22; badge line in nemesis README. |
 | Recruiting/design-partners language | Dropped | Outreach/prohibited. |
 | KnockOn cold-test figures (77/79, 97.5%, 0 wrong) | Dropped | Not in the verified claim set; the README's referenced `releasenotes/examples/...` evidence files are absent from the checkout. |
 | Other prior rows (Feedline 339 tests / median lag 294s; Parapix 217 tests / 9-9 / 24-24 / skew 5-6; OrbitAlgo 132,035 lines / 2,400+ tests; harness Stages A-D) | Not carried | Not in this job's verified claim set; not used. |
@@ -50,8 +50,8 @@ Scope: every claim used in `README.md` and `docs/index.html` in this repository.
       "used": true
     },
     {
-      "id": "parapix-pypi-0.5.1",
-      "claim": "parapix 0.5.1 is on PyPI",
+      "id": "parapix-pypi-0.6.0",
+      "claim": "parapix 0.6.0 is on PyPI",
       "status": "verified",
       "source": "https://pypi.org/pypi/parapix/json",
       "used": true
@@ -64,8 +64,8 @@ Scope: every claim used in `README.md` and `docs/index.html` in this repository.
       "used": true
     },
     {
-      "id": "nemesis-pypi-0.17.0",
-      "claim": "nemesis-harness 0.17.0 is on PyPI",
+      "id": "nemesis-pypi-0.18.0",
+      "claim": "nemesis-harness 0.18.0 is on PyPI",
       "status": "verified",
       "source": "https://pypi.org/pypi/nemesis-harness/json",
       "used": true
@@ -108,10 +108,10 @@ Scope: every claim used in `README.md` and `docs/index.html` in this repository.
     },
     {
       "id": "m8ven-listing",
-      "claim": "M8ven listing",
-      "status": "dropped",
-      "reason": "verification pending at STOP; not used",
-      "used": false
+      "claim": "M8ven Verified Publisher (Nemesis)",
+      "status": "verified",
+      "source": "M8ven listing, verified 2026-12-22",
+      "used": true
     },
     {
       "id": "recruiting-language",
