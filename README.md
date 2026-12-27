@@ -9,8 +9,8 @@ Before software, I worked in multi-trade construction, welding and mechanical re
 ## Exhibits
 
 ### Nemesis — red-team harness for AI agents
-PyPI 0.18.0 · M8ven Verified Publisher · 327 tests, 124 agent + 36 chat cases. In the WO-024 paired run, 6/82 agent attacks and 0/42 agent clean controls were compromised in both arms (case-level, 5 trials per case; no ordering claim).
-[Repository](https://github.com/kopekijay11-hub/nemesis) · [PyPI](https://pypi.org/project/nemesis-harness/)
+PyPI v0.20.3 (`nemesis-harness`) · M8ven Verified Publisher · deterministic grading, no LLM judge. WO-036 measured (qwen3:14b): 38/108 cases ever compromised (35.2% [26.8%, 44.6%]), cleans 1/54, engaged 90/90 in every family.
+[Repository](https://github.com/kopekijay11-hub/nemesis) · [PyPI](https://pypi.org/project/nemesis-harness/) · [DEV](https://dev.to/kopekijay11hub/i-was-wrong-again-with-its-tools-restored-the-model-folded-on-38-of-108-attacks-32hd)
 
 ### KnockOn — release notes you can check against your commits
 PyPI 0.1.1 · GitHub Marketplace Action live · audit 78/100. Deterministic release-notes CLI. Honest verdict so far: NOT_CLEARLY_LESS_WORK against free alternatives; validation ongoing.

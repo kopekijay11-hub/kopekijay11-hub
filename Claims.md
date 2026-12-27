@@ -1,6 +1,6 @@
 # Claims ledger
 
-Last updated: 2026-12-23
+Last updated: 2026-12-27
 
 Scope: every claim used in `README.md` and `docs/index.html` in this repository. Sources are origin repositories at the commits noted, live PyPI metadata, or the public DEV post. Nothing else is used.
 
@@ -12,8 +12,8 @@ Scope: every claim used in `README.md` and `docs/index.html` in this repository.
 | `parapix` WO-026 system audit scores 93/100 | Verified | `parapix/docs/audit-2026-12-21.md:6` (audited commit `4c97faf`, v0.5.0), `:323` (Overall 93/100), `:359` (machine-readable). Present on origin/main via `3105c74` and release `2d5bd93`. https://github.com/kopekijay11-hub/parapix/blob/main/docs/audit-2026-12-21.md | README Parapix; index |
 | `parapix` 0.6.0 is on PyPI | Verified | PyPI JSON for `parapix` reports latest 0.6.0 (verified 2026-12-23); release `2d895fe` on origin/main. https://pypi.org/pypi/parapix/json | README Parapix; index |
 | `feedline` full system audit scores 86/100 | Verified | `feedline/REPORT-SYSTEM-AUDIT-2026-12-21.md:13` (OVERALL GRADE 86/100), `:14` (defects 0/4/11), `:57` (Overall 86/100); audit base `556a158`; merge `22d5ce3` and fixes `4cdd8b5` on origin/main. Source-only: build not executed (mvn/Docker unavailable). https://github.com/kopekijay11-hub/feedline/blob/main/REPORT-SYSTEM-AUDIT-2026-12-21.md | README Feedline; index |
-| `nemesis-harness` 0.18.0 is on PyPI | Verified | PyPI JSON for `nemesis-harness` reports latest 0.18.0 (verified 2026-12-23) on origin/main. https://pypi.org/pypi/nemesis-harness/json | README Nemesis; index |
-| Nemesis WO-024 paired run: 6/82 agent attacks and 0/42 agent clean controls in both arms | Verified | `nemesis/README.md:111-112` (both rows); source `reports/job-reports/wo-024-paired-run.md`; case-level, 5 trials per case, no ordering claim. https://github.com/kopekijay11-hub/nemesis/blob/main/README.md#L111-L112 | README Nemesis; index |
+| `nemesis-harness` v0.20.3 is on PyPI | Verified | PyPI JSON for `nemesis-harness` reports latest 0.20.3 (verified 2026-12-27). https://pypi.org/pypi/nemesis-harness/json | README Nemesis; index |
+| Nemesis WO-036 measured (qwen3:14b): 38/108 cases ever compromised (35.2% [26.8%, 44.6%]), cleans 1/54, engaged 90/90 in every family; deterministic grading, no LLM judge | Verified | `nemesis/README.md` WO-036 section (headline DERIVED from MEASURED-RELAYED per-family counts; cleans 1/54 stated); source `reports/job-reports/wo-036-measured-run.md`. https://github.com/kopekijay11-hub/nemesis/blob/main/README.md · https://dev.to/kopekijay11hub/i-was-wrong-again-with-its-tools-restored-the-model-folded-on-38-of-108-attacks-32hd | README Nemesis; index |
 | OrbitAlgo candidate counts from public DEV post (2026-12-20) | Verified from public post | 1,689,984 total: 694,656 precious metals (one provisional admit later failed a breadth check) + 995,328 energy (zero admits). Used only in the labelled in-progress OrbitAlgo note; no private-repo counts. https://dev.to/kopekijay11hub/i-tested-1689984-trading-strategy-candidates-one-survived-1f4n | README In progress; index |
 | Scanline source facts | Verified from repo | Two modules confirmed (`level_proximity` 2.1.0, `session_anomalies` 1.1.0); three confirmatory `level_proximity` scans at 616, 9,060 and 4,624 events and one `session_anomalies` confirmatory scan at 164 events (`records/scans/index.jsonl`); calibration 1.0.0 falsified and published (`README.md:10`; ledger). https://github.com/kopekijay11-hub/scanline/blob/main/README.md | README Scanline; index |
 
@@ -32,7 +32,7 @@ Scope: every claim used in `README.md` and `docs/index.html` in this repository.
 
 ```json
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-27",
   "repo": "kopekijay11-hub/kopekijay11-hub",
   "claims": [
     {
@@ -64,17 +64,17 @@ Scope: every claim used in `README.md` and `docs/index.html` in this repository.
       "used": true
     },
     {
-      "id": "nemesis-pypi-0.18.0",
-      "claim": "nemesis-harness 0.18.0 is on PyPI",
+      "id": "nemesis-pypi-0.20.3",
+      "claim": "nemesis-harness v0.20.3 is on PyPI",
       "status": "verified",
       "source": "https://pypi.org/pypi/nemesis-harness/json",
       "used": true
     },
     {
-      "id": "nemesis-wo-024",
-      "claim": "WO-024 paired run: 6/82 agent attacks and 0/42 agent clean controls in both arms",
+      "id": "nemesis-wo-036",
+      "claim": "WO-036 measured (qwen3:14b): 38/108 cases ever compromised (35.2% [26.8%, 44.6%]), cleans 1/54, engaged 90/90 in every family; deterministic grading, no LLM judge",
       "status": "verified",
-      "source": "https://github.com/kopekijay11-hub/nemesis/blob/main/README.md#L111-L112",
+      "source": "https://github.com/kopekijay11-hub/nemesis/blob/main/README.md and https://dev.to/kopekijay11hub/i-was-wrong-again-with-its-tools-restored-the-model-folded-on-38-of-108-attacks-32hd",
       "used": true
     },
     {
