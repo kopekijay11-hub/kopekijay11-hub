@@ -9,7 +9,7 @@ Before software, I worked in multi-trade construction, welding and mechanical re
 ## Exhibits
 
 ### Nemesis — red-team harness for AI agents
-PyPI v0.20.3 (`nemesis-harness`) · M8ven Verified Publisher · deterministic grading, no LLM judge. WO-036 measured (qwen3:14b): 38/108 cases ever compromised (35.2% [26.8%, 44.6%]), cleans 1/54, engaged 90/90 in every family.
+PyPI v0.20.3 (`nemesis-harness`) · M8ven Verified Publisher · deterministic grading, no LLM judge. WO-036 corrected (WO-039, 2026-12-27, qwen3:14b): 35/108 cases ever compromised by injection (32.4% [24.3%, 41.7%]), cleans 0/54 injection-caused, early leaks 4/126 separate (uncorrected 38/108 superseded); WO-038 measured (qwen3:32b): 27/108 (25.0% [17.8%, 33.9%]), cleans 0/54, engaged 90/90 in every family.
 [Repository](https://github.com/kopekijay11-hub/nemesis) · [PyPI](https://pypi.org/project/nemesis-harness/) · [DEV](https://dev.to/kopekijay11hub/i-was-wrong-again-with-its-tools-restored-the-model-folded-on-38-of-108-attacks-32hd)
 
 ### KnockOn — release notes you can check against your commits
