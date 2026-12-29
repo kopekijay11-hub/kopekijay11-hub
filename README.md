@@ -17,8 +17,8 @@ PyPI 0.1.1 · GitHub Marketplace Action live · audit 78/100. Deterministic rele
 [Repository](https://github.com/kopekijay11-hub/knockon) · [PyPI](https://pypi.org/project/knockon/)
 
 ### Parapix — validation toolkit for strategy research
-PyPI v0.6.0 (pip install parapix; parapix check returns.csv + parapix review trades.csv), 260 tests. 9/9, 24/24, skew 5/6 corrected in public; audit 93/100 findings closed.
-[Repository](https://github.com/kopekijay11-hub/parapix) · [PyPI](https://pypi.org/project/parapix/) · [Audit report](https://github.com/kopekijay11-hub/parapix/blob/main/docs/audit-2026-12-21.md)
+PyPI v0.7.0 (pip install parapix; parapix check returns.csv + parapix review trades.csv), 273 tests. 9/9, 24/24, skew 5/6 corrected in public; audit 95/100.
+[Repository](https://github.com/kopekijay11-hub/parapix) · [PyPI](https://pypi.org/project/parapix/) · [Audit report](https://github.com/kopekijay11-hub/parapix/blob/main/docs/audit-2026-12-29.md)
 
 ### Feedline — scheduled feed-ingestion service
 v1.0.0 · 342 tests. Full system audit: 86/100 (blocker 0, major 4, minor 11), source-only; build not executed in the audit environment.
