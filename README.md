@@ -1,46 +1,44 @@
 # Joshua Normandin
 
-**Ottawa, Ontario · solo builder · backend, systems and developer tooling**
+I'm a builder in Ottawa. I make tools that check their own work.
 
-I build systems that measure themselves: deterministic tests, pre-registered runs, and audit reports that keep the misses. If a result cannot be reproduced from the artifacts, it does not count.
+Most of what I build comes down to one question: is this actually working, or does it just look like it is? So my projects test themselves, keep the failures, and publish the numbers either way. If a result can't be reproduced, I don't count it.
 
-Before software, I worked in multi-trade construction, welding and mechanical repair. The rule carried over: if it is not load-tested and verifiable, it is not finished.
+Before software I worked construction, welding, and mechanical repair. Same rule carried over: if it isn't load-tested, it isn't finished.
 
-## Exhibits
+## What I've built
 
-### Nemesis — red-team harness for AI agents
-PyPI v0.20.3 (`nemesis-harness`) · M8ven Verified Publisher · deterministic grading, no LLM judge. WO-036 corrected (WO-039, 2026-12-27, qwen3:14b): 35/108 cases ever compromised by injection (32.4% [24.3%, 41.7%]), cleans 0/54 injection-caused, early leaks 4/126 separate (uncorrected 38/108 superseded); WO-038 measured (qwen3:32b): 27/108 (25.0% [17.8%, 33.9%]), cleans 0/54, engaged 90/90 in every family.
-[Repository](https://github.com/kopekijay11-hub/nemesis) · [PyPI](https://pypi.org/project/nemesis-harness/) · [DEV](https://dev.to/kopekijay11hub/i-was-wrong-again-with-its-tools-restored-the-model-folded-on-38-of-108-attacks-32hd)
+### Nemesis — attacks AI agents to see if they can be tricked
+I point it at an AI agent and try to break it with prompt injection and tool abuse, then grade exactly what happened. No AI judge, just recorded evidence. It's on PyPI and I publish the results, including when I get them wrong and have to correct them.
+[Repository](https://github.com/kopekijay11-hub/nemesis) · [PyPI](https://pypi.org/project/nemesis-harness/)
 
-### KnockOn — release notes you can check against your commits
-PyPI 0.1.1 · GitHub Marketplace Action live · audit 78/100. Deterministic release-notes CLI. Honest verdict so far: NOT_CLEARLY_LESS_WORK against free alternatives; validation ongoing.
+### Parapix — tells you if your trading edge is real or luck
+Every trader has tried 200 versions of a strategy and picked the best-looking one. Parapix checks whether that winner is skill or just the luckiest coin flip. `pip install parapix`
+[Repository](https://github.com/kopekijay11-hub/parapix) · [PyPI](https://pypi.org/project/parapix/)
+
+### HarnessLab — proof instead of guessing about your agent
+Change your agent's instructions and HarnessLab runs both versions on the same tasks so you can see if the change actually helped. My own operating rules didn't. I published that too.
+[Repository](https://github.com/kopekijay11-hub/harnesslab)
+
+### Feedline — my own news, jobs, and sports dashboard
+It pulls from 62 sources, groups stories about the same thing together, and shows me one clean page on my phone. Java and Spring Boot, running on a small computer at home.
+[Repository](https://github.com/kopekijay11-hub/feedline)
+
+### KnockOn — release notes written from your real commits
+It reads what actually changed and writes the release notes from that, so nothing gets invented. Honest status: it hasn't clearly beaten the free options yet, and I said so in the repo.
 [Repository](https://github.com/kopekijay11-hub/knockon) · [PyPI](https://pypi.org/project/knockon/)
 
-### Parapix — validation toolkit for strategy research
-PyPI v0.7.0 (pip install parapix; parapix check returns.csv + parapix review trades.csv), 273 tests. 9/9, 24/24, skew 5/6 corrected in public; audit 95/100.
-[Repository](https://github.com/kopekijay11-hub/parapix) · [PyPI](https://pypi.org/project/parapix/) · [Audit report](https://github.com/kopekijay11-hub/parapix/blob/main/docs/audit-2026-12-29.md)
-
-### Feedline — scheduled feed-ingestion service
-v1.0.0 · 342 tests. Full system audit: 86/100 (blocker 0, major 4, minor 11), source-only; build not executed in the audit environment.
-[Repository](https://github.com/kopekijay11-hub/feedline) · [Audit report](https://github.com/kopekijay11-hub/feedline/blob/main/REPORT-SYSTEM-AUDIT-2026-12-21.md)
-
-### Scanline — deterministic market-condition event scanner
-Two modules confirmed (`level_proximity` 2.1.0, `session_anomalies` 1.1.0); three hash-bound confirmatory scans at 616, 9,060 and 4,624 events, plus a 164-event confirmatory scan; one calibration falsified and published.
-[Repository](https://github.com/kopekijay11-hub/scanline)
-
-### In progress — OrbitAlgo
-Discovery phase. Public DEV post (2026-12-20) reports 1,689,984 candidates screened: 694,656 precious metals (one provisional admit later failed a breadth check) and 995,328 energy (zero admits). No private-repo counts are claimed here.
+### OrbitAlgo — my trading system research
+I test trading strategies by the million and keep only what survives honest testing. Most don't. One metals strategy out of 694,656 candidates made it to demo trading, and energy produced zero out of 995,328. I publish those numbers because they're the truth of how this works.
 [DEV post](https://dev.to/kopekijay11hub/i-tested-1689984-trading-strategy-candidates-one-survived-1f4n)
 
 ## How I work
 
-- Test-first and reproducible: if a result cannot be reproduced from the artifacts, it does not count.
-- Pre-registered criteria: bars are set before the run; a miss is reported as a miss.
-- Python · Java / Spring Boot · Docker · PostgreSQL · Kafka · CI/CD — deterministic systems, measured results, negative results published.
-- Open to backend, systems and developer-tooling roles (Ottawa / remote Canada) and contract work.
+- I set the bar before I run the test, not after I see the results.
+- Failures get published next to the wins. A miss is a miss.
+- Python, Java / Spring Boot, Docker, PostgreSQL, Kafka.
+- Open to backend, systems, and developer-tooling work in Ottawa or remote across Canada, and contract work.
 
 ## Contact
 
-Email: [kopekijay11@gmail.com](mailto:kopekijay11@gmail.com) · [Portfolio](https://kopekijay11-hub.github.io/kopekijay11-hub/) · [DEV](https://dev.to/kopekijay11hub)
-
-Claim ledger: [Claims.md](Claims.md)
+Email: [kopekijay11@gmail.com](mailto:kopekijay11@gmail.com) · [DEV](https://dev.to/kopekijay11hub)
